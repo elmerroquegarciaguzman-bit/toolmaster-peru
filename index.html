@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#b90000">
+
+<title>TOOL MASTER PERÚ</title>
+
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="https://i.postimg.cc/SYcQtD9T/toolmaster-favicon.png">
+
+<style>
+body {
+  margin: 0;
+  background: #101010;
+  color: white;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.logo {
+  width: 180px;
+  max-width: 80%;
+}
+.contenedor {
+  padding: 25px;
+}
+.boton {
+  display: inline-block;
+  background: #c90000;
+  color: white;
+  padding: 16px 30px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<img class="logo"
+src="https://i.postimg.cc/dZGQS4Cp/toolmaster-logo-512.png"
+alt="TOOL MASTER PERÚ">
+
+<h1>TOOL MASTER PERÚ</h1>
+
+<p>Descubre las mejores herramientas</p>
+
+<a class="boton"
+href="https://script.google.com/macros/s/AKfycbz4PyAL40wuxaHduoNYFBLxp0_TBWa3BNaVdCv_P_8sKA8bLnd7WFOBS0mqFpkiK6n8/exec">
+INGRESAR AL CATÁLOGO
+</a>
+
+</div>
+
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('./sw.js')
+    .catch(console.error);
+}
+</script>
+
+</body>
+</html>
